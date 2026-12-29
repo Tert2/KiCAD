@@ -670,7 +670,7 @@
     "meta": {
       "version": 1
     },
-    "page_layout_descr_file": "",
+    "page_layout_descr_file": "robo_neo",
     "plot_directory": "",
     "reuse_designators": true,
     "subpart_first_id": 65,
